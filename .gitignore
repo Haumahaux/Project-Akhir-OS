@@ -1,0 +1,15 @@
+# Credentials
+*.pem
+*.key
+id_rsa*
+.env
+
+docker-image-*.tar
+.DS_Store
+Thumbs.db
+
+data/archives/*.tar.gz
+data/archives/*.sha256
+
+data/processed/*
+
