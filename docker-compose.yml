@@ -1,0 +1,35 @@
+version: "2.4"
+
+services:
+  log-collector:
+    build: .
+    container_name: log-collector
+    env_file: .env
+    mem_limit: 256m
+    cpus: 0.5
+    volumes:
+      - log-data:/data/sample-logs
+      - processed-data:/data/processed
+    networks:
+      - lognet
+
+  log-archiver:
+    build: .
+    container_name: log-archiver
+    env_file: .env
+    mem_limit: 256m
+    cpus: 0.5
+    volumes:
+      - processed-data:/data/processed
+      - archive-data:/data/archives
+    networks:
+      - lognet
+
+volumes:
+  log-data:
+  processed-data:
+  archive-data:
+
+networks:
+  lognet:
+    driver: bridge
