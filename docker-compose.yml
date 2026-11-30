@@ -1,25 +1,35 @@
-version: "2.4"
-
 services:
   log-collector:
     build: .
     container_name: log-collector
-    env_file: .env
+    env_file:
+      - .env.example
     mem_limit: 256m
     cpus: 0.5
+    stdin_open: true
+    tty: true
+    command: tail -f /dev/null
+    ports:
+      - "2222:22"
     volumes:
       - log-data:/data/sample-logs
       - processed-data:/data/processed
+      - archive-data:/data/archives
     networks:
       - lognet
 
   log-archiver:
     build: .
     container_name: log-archiver
-    env_file: .env
+    env_file:
+      - .env.example
     mem_limit: 256m
     cpus: 0.5
+    stdin_open: true
+    tty: true
+    command: tail -f /dev/null
     volumes:
+      - log-data:/data/sample-logs
       - processed-data:/data/processed
       - archive-data:/data/archives
     networks:
