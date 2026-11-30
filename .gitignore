@@ -12,4 +12,21 @@ data/archives/*.tar.gz
 data/archives/*.sha256
 
 data/processed/*
+*.bak
 
+# Generated runtime output
+pipeline.log
+*.bak
+data/archives/*
+!data/archives/.gitkeep
+data/processed/*
+
+# Generated runtime output
+.env
+*.pem
+*.key
+id_rsa*
+pipeline.log
+data/processed/
+data/archives/
+*.bak
