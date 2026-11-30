@@ -77,6 +77,14 @@ if ! ( cd "$OUTPUT_DIR" && sha256sum "$ARCHIVE_NAME" >> checksums.sha256 ); then
 fi
 log "SUCCESS: Checksum ditambahkan ke checksums.sha256"
 
+# Backup otomatis (dipakai recovery.sh)
+BACKUP_DIR="$OUTPUT_DIR/backup"
+if ! mkdir -p "$BACKUP_DIR" || ! cp "$ARCHIVE_PATH" "$BACKUP_DIR/"; then
+    log "ERROR: Gagal membuat backup arsip."
+    exit 2
+fi
+log "SUCCESS: Backup disalin ke $BACKUP_DIR"
+
 # Manifest
 SIZE=$(stat -c %s "$ARCHIVE_PATH")
 {
