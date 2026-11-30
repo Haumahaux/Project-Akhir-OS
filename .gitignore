@@ -30,3 +30,4 @@ pipeline.log
 data/processed/
 data/archives/
 *.bak
+pipeline.log

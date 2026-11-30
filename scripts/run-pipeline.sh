@@ -85,7 +85,7 @@ done
 
 # Step 1: Generate log simulasi
 run_step 1 "GENERATE LOG" \
-    "bash ${PROJECT_DIR}/${GENERATOR_SCRIPT}"
+    "bash ${PROJECT_DIR}/${GENERATOR_SCRIPT} ${SOURCE_DIR}"
 
 # Step 2: Kumpulkan dan pilah log
 run_step 2 "COLLECT & CLASSIFY LOG" \
