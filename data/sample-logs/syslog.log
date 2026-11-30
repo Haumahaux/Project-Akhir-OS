@@ -1,0 +1,60 @@
+2024-11-28 08:01:26 INFO syslog Network interface eth0 up
+2024-11-28 08:01:36 WARN syslog Memory usage tinggi 85%
+2024-11-28 08:01:53 ERROR syslog Disk I/O error pada /dev/sda
+2024-11-28 08:02:03 CRITICAL syslog Out of memory: proses dibunuh oleh OOM killer
+2024-11-28 08:02:21 WARN syslog Memory usage tinggi 85%
+2024-11-28 08:02:39 WARN syslog Disk usage mencapai 80%
+2024-11-28 08:02:45 INFO syslog Service nginx started
+2024-11-28 08:03:05 WARN syslog Swap usage meningkat
+2024-11-28 08:03:11 INFO syslog Service nginx started
+2024-11-28 08:03:14 ERROR syslog Timeout koneksi ke DNS server
+2024-11-28 08:03:25 INFO syslog Service cron started
+2024-11-28 08:03:34 ERROR syslog Gagal mount /dev/sdb1
+2024-11-28 08:03:51 ERROR syslog Timeout koneksi ke DNS server
+2024-11-28 08:04:01 WARN syslog CPU load average tinggi
+2024-11-28 08:04:06 CRITICAL syslog Kernel panic detected
+2024-11-28 08:04:07 INFO syslog Network interface eth0 up
+2024-11-28 08:04:13 INFO syslog Service nginx started
+2024-11-28 08:04:30 WARN syslog CPU load average tinggi
+2024-11-28 08:04:45 INFO syslog Service nginx started
+2024-11-28 08:04:55 INFO syslog Sistem startup berhasil
+2024-11-28 08:04:59 WARN syslog Swap usage meningkat
+2024-11-28 08:05:14 CRITICAL syslog Kernel panic detected
+2024-11-28 08:05:16 INFO syslog NTP sync berhasil
+2024-11-28 08:05:21 WARN syslog Swap usage meningkat
+2024-11-28 08:05:41 WARN syslog Memory usage tinggi 85%
+2024-11-28 08:05:48 ERROR syslog Timeout koneksi ke DNS server
+2024-11-28 08:06:03 INFO syslog Service cron started
+2024-11-28 08:06:14 ERROR syslog Disk I/O error pada /dev/sda
+2024-11-28 08:06:32 CRITICAL syslog Kernel panic detected
+2024-11-28 08:06:47 WARN syslog CPU load average tinggi
+2024-11-28 08:06:49 INFO syslog NTP sync berhasil
+2024-11-28 08:07:04 INFO syslog Service cron started
+2024-11-28 08:07:18 INFO syslog Sistem startup berhasil
+2024-11-28 08:07:30 CRITICAL syslog Filesystem read-only terdeteksi
+2024-11-28 08:07:33 INFO syslog NTP sync berhasil
+2024-11-28 08:07:49 INFO syslog Sistem startup berhasil
+2024-11-28 08:07:53 INFO syslog Service cron started
+2024-11-28 08:08:04 ERROR syslog Disk I/O error pada /dev/sda
+2024-11-28 08:08:20 INFO syslog Service cron started
+2024-11-28 08:08:23 WARN syslog Disk usage mencapai 80%
+2024-11-28 08:08:41 WARN syslog Disk usage mencapai 80%
+2024-11-28 08:08:48 INFO syslog Service cron started
+2024-11-28 08:09:03 INFO syslog NTP sync berhasil
+2024-11-28 08:09:20 INFO syslog NTP sync berhasil
+2024-11-28 08:09:39 ERROR syslog Gagal mount /dev/sdb1
+2024-11-28 08:09:48 ERROR syslog Timeout koneksi ke DNS server
+2024-11-28 08:09:55 INFO syslog NTP sync berhasil
+2024-11-28 08:09:57 INFO syslog Network interface eth0 up
+2024-11-28 08:10:03 INFO syslog Network interface eth0 up
+2024-11-28 08:10:11 INFO syslog Sistem startup berhasil
+2024-11-28 08:10:16 ERROR syslog Service mysql gagal start
+2024-11-28 08:10:28 WARN syslog Memory usage tinggi 85%
+2024-11-28 08:10:47 ERROR syslog Disk I/O error pada /dev/sda
+2024-11-28 08:10:50 INFO syslog Service nginx started
+2024-11-28 08:10:58 WARN syslog Memory usage tinggi 85%
+2024-11-28 08:11:05 ERROR syslog Timeout koneksi ke DNS server
+2024-11-28 08:11:11 INFO syslog NTP sync berhasil
+2024-11-28 08:11:17 INFO syslog Sistem startup berhasil
+2024-11-28 08:11:27 WARN syslog CPU load average tinggi
+2024-11-28 08:11:31 ERROR syslog Disk I/O error pada /dev/sda
